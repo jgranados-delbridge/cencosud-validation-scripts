@@ -1,0 +1,48 @@
+{
+  "name": "document-comparison-tool",
+  "version": "1.0.0",
+  "description": "Automated document comparison between Azure CosmosDB and MongoDB",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "jest",
+    "lint": "eslint src/",
+    "docker:build": "docker build -t document-comparator .",
+    "docker:run": "docker run --env-file .env document-comparator"
+  },
+  "keywords": [
+    "cosmosdb",
+    "mongodb",
+    "document",
+    "comparison",
+    "validation",
+    "database"
+  ],
+  "author": "Delbridge Solutions",
+  "license": "MIT",
+  "dependencies": {
+    "@azure/cosmos": "^4.0.0",
+    "mongodb": "^6.3.0",
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "lodash": "^4.17.21",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.56.0",
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/delbridge/cencosud-chile-validation-scripts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/delbridge/cencosud-chile-validation-scripts/issues"
+  }
+}
