@@ -1,0 +1,19 @@
+{
+  "collections": [
+    {
+      "name": "users_test",
+      "description": "User documents comparison",
+      "idField": "_id",
+      "documentIds": [
+        "6463d1790c6e9289cc5719f8",
+        "6463d1ec0c6e9289cc5719f9",
+        "6463d1f00c6e9289cc5719fa"
+      ]
+    }
+  ],
+  "comparisonOptions": {
+    "ignoreFields": ["_ts", "ttl", "lastModified"],
+    "deepCompare": true,
+    "logDifferences": true
+  }
+}
